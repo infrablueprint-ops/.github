@@ -89,7 +89,6 @@ Series: ⚛️ arXiv Research Briefs (Tuesday) • 🏗️ DevOps Blueprints (Th
 | 2026-12-06 | [I Fed 5,000 Files to an AI Code Reviewer. It Read 9.](https://youtu.be/NG9cRvBpUGM) | [▶️](https://youtu.be/8GJm1ZWquhU) |
 | 2026-12-08 | [Flide: 9.5x Faster AI Decisions, But Only on Small Models](https://youtu.be/RKi_Q94r700) | [▶️](https://youtu.be/BgKrHaV3xCM) |
 | 2026-12-10 | [Ingress NGINX Is Retired: Your Cluster Still Runs, Unpatched](https://youtu.be/Oxm6ELxkCsM) | [▶️](https://youtu.be/l9L_SX0Qc_s) |
-| 2026-12-11 | [Qwen 4 35B Doesn't Fit My 16GB GPU. Can It Beat Qwen 3.8 27B?](https://youtu.be/tf9zwpnC2G0) | [▶️](https://youtu.be/1xM4zhYU1B4) |
 | 2026-12-12 | [Docker Builds in CI: Fast Caches Without Leaking Secrets](https://youtu.be/fqcbKrjai5o) | [▶️](https://youtu.be/qp2PehmCytE) |
 | 2026-12-13 | [My AI Agent Clicks the Web With 88 Tokens, Not 1,051](https://youtu.be/EwCeOeDdop4) | [▶️](https://youtu.be/j4fa7-fZ_kc) |
 | 2026-12-15 | [This Robot AI Ignores 85% of Its Main Camera. 96% Success.](https://youtu.be/z9IHVfaE9VU) | [▶️](https://youtu.be/1tYI8c969h0) |
