@@ -92,6 +92,7 @@ Series: ⚛️ arXiv Research Briefs (Tuesday) • 🏗️ DevOps Blueprints (Th
 | 2026-12-12 | [Docker Builds in CI: Fast Caches Without Leaking Secrets](https://youtu.be/fqcbKrjai5o) | [▶️](https://youtu.be/qp2PehmCytE) |
 | 2026-12-13 | [My AI Agent Clicks the Web With 88 Tokens, Not 1,051](https://youtu.be/EwCeOeDdop4) | [▶️](https://youtu.be/j4fa7-fZ_kc) |
 | 2026-12-15 | [This Robot AI Ignores 85% of Its Main Camera. 96% Success.](https://youtu.be/z9IHVfaE9VU) | [▶️](https://youtu.be/1tYI8c969h0) |
+| 2026-12-16 | [Qwen 4 35B vs Qwen 3.8 for Coding: Worth the Slowdown?](https://youtu.be/enAWOHczGHs) | [▶️](https://youtu.be/UL3XSLeHEMo) |
 | 2026-12-17 | [Your Code Freeze Won't Stop Config Outages. Do This Instead](https://youtu.be/mhc37RbzCLU) | [▶️](https://youtu.be/-uM1cfTSN1s) |
 | 2026-12-19 | [When Docker Is the Wrong Tool: systemd, Podman and Incus](https://youtu.be/45i66tA_K7g) | [▶️](https://youtu.be/Qjqh3lsMNvI) |
 | 2026-12-20 | [This AI News Filter Judges Articles on 1,000 Characters](https://youtu.be/g5zbG3-axkE) | [▶️](https://youtu.be/2yIYusUCt7E) |
