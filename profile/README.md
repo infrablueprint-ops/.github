@@ -99,10 +99,13 @@ Series: ⚛️ arXiv Research Briefs (Tuesday) • 🏗️ DevOps Blueprints (Th
 | 2026-12-22 | [Don't Let the AI Solve the Puzzle. Let It Translate Instead](https://youtu.be/gxqjaS5XQO8) | [▶️](https://youtu.be/ZLqupn_TpzE) |
 | 2026-12-24 | [Christmas Eve On-Call: 6 Read-Only Checks Before You Log Off](https://youtu.be/xq1YZLkfkg0) | [▶️](https://youtu.be/8SmbY1trzNU) |
 | 2026-12-25 | [Byte Plays Scrooge: A Christmas Carol for Sysadmins](https://youtu.be/6rWztcd-7vc) | [▶️](https://youtu.be/dqrPZ6RUpBc) |
+| 2026-12-26 | [Free Suno Alternative on My PC vs Google's Paid Music AI](https://youtu.be/WCejWLGqQBg) | [▶️](https://youtu.be/Y6oSuq0fFpQ) |
 | 2026-12-27 | [Christmas Homelab: What a Mini PC Really Draws at Idle](https://youtu.be/yWf_49pcAJA) | [▶️](https://youtu.be/tY7UBjxq1lE) |
 | 2026-12-29 | [You Can Dial an AI's Personality. The Dials Drag Each Other](https://youtu.be/pyiev1CGzSc) | [▶️](https://youtu.be/SCmtO_hggaE) |
 | 2026-12-31 | [What We Claimed in 2026, and What We Never Ran](https://youtu.be/i3A0k7MrwNU) | [▶️](https://youtu.be/wPHYtQ2a2Oo) |
 | 2027-01-03 | [2027 Cloud Forecast: What the Sources Prove and What They Don't](https://youtu.be/IK4gXu1jwMM) | [▶️](https://youtu.be/qypypMJzru8) |
+| 2027-01-05 | [Speculative Decoding Slows 1 in 4 Requests on Busy Servers](https://youtu.be/FndAY5G0mI8) | [▶️](https://youtu.be/cS-r2DzO2Jg) |
+| 2027-01-07 | [Qwen 4 Built a Whole Game by Itself. Every Test Passed](https://youtu.be/38BoDmalrok) | [▶️](https://youtu.be/8PlFepAkatg) |
 
 Videos with a future date go public on that date (links work once they are live).
 
